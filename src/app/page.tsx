@@ -1,103 +1,114 @@
-import Image from "next/image";
+import React from 'react'
+import Link from 'next/link'
+import { ImGithub } from 'react-icons/im'
+import { MdMailOutline } from 'react-icons/md'
+import ProjectItem from '@/components/ProjectItem'
 
-export default function Home() {
+export default function page() {
+  const projects25H2 = [
+    {
+      name: 'clerk-app',
+      desc: '웹서버보안프로그래밍 실습 1',
+      github: 'https://github.com/seojin23/clerk-app',
+      vercel: 'https://clerk-app-one.vercel.app/',
+    },
+    {
+      name: 'mongodb-crud',
+      desc: '웹서버보안프로그래밍 실습 2',
+      github: 'https://github.com/seojin23/mongodb',
+    },
+  ]
+
+  const projects25H1 = [
+    {
+      name: 'WebDemo',
+      desc: '웹프로그래밍 실습 1',
+      github: 'https://www.github.com/seojin23/WebDemo',
+      vercel: 'https://web-demo-xi-jet.vercel.app/',
+    },
+    {
+      name: 'HTML Demo',
+      desc: '웹프로그래밍 실습 2',
+      github: 'https://www.github.com/seojin23/HTMLDemo',
+      vercel: 'https://html-demo-seven.vercel.app/',
+    },
+    {
+      name: 'FRAMEWORK',
+      desc: '웹프로그래밍 중간평가 프로젝트',
+      github: 'https://www.github.com/seojin23/FRAMEWORK',
+      vercel: 'https://framework-eta-nine.vercel.app/',
+    },
+    {
+      name: 'VisualDS',
+      desc: '웹프로그래밍 기말평가 프로젝트',
+      github: 'https://www.github.com/seojin23/visualDS',
+      vercel: 'https://visual-ds-psi.vercel.app/',
+    },
+    {
+      name: 'Web Portfolio',
+      desc: '웹프로그래밍 중간평가 포트폴리오',
+      github: 'https://github.com/seojin23/Web_Portfolio',
+      vercel: 'https://web-portfolio-phi-rose.vercel.app/',
+    },
+    {
+      name: 'Web Portfolio 2',
+      desc: '웹프로그래밍 기말평가 포트폴리오',
+      github: 'https://github.com/seojin23/Web_Portfolio_2',
+      vercel: 'https://web-portfolio-2-inky.vercel.app/',
+    },
+  ]
+
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="">
+      <div className="flex flex-col text-center my-20 gap-4">
+        <h1 className="font-extrabold text-4xl mb-6">Portfolio</h1>
+        <h2 className="font-bold text-2xl">한서진</h2>
+        <p className="font-bold">중부대학교 정보보호학전공</p>
+      </div>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      <hr className="border border-gray-600" />
+      <div className="text-xs font-extralight flex flex-row gap-4 justify-end items-center">
+        <div className="flex flex-row gap-1 items-center">
+          <MdMailOutline />
+          <p>seozz2@jmail.com</p>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        <div className="flex flex-row gap-1 items-center">
+          <ImGithub />
+          <Link
+            href={'https://github.com/seojin23'}
+            className="hover:underline"
+          >
+            github.com/seojin23
+          </Link>
+        </div>
+      </div>
+
+      <div className="my-12 px-20">
+        <h3 className="font-bold text-xl">2025 H2</h3>
+        <ul className="mt-6 mb-12 flex flex-col gap-6">
+          {projects25H2.map((project, idx) => (
+            <ProjectItem
+              key={`group1-${idx}`}
+              name={project.name}
+              desc={project.desc}
+              github={project.github}
+              vercel={project.vercel}
+            />
+          ))}
+        </ul>
+        <h3 className="font-bold text-xl">2025 H1</h3>
+        <ul className="my-6 flex flex-col gap-6">
+          {projects25H1.map((project, idx) => (
+            <ProjectItem
+              key={`group1-${idx}`}
+              name={project.name}
+              desc={project.desc}
+              github={project.github}
+              vercel={project.vercel}
+            />
+          ))}
+        </ul>
+      </div>
     </div>
-  );
+  )
 }
